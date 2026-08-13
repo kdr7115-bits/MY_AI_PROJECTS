@@ -62,7 +62,7 @@ The total length of this audio file determines the total video length â€” all se
 ### 5. Run the script
 
 ```bash
-python your_script_name.py
+python animate.py
 ```
 
 The script will:
@@ -136,7 +136,7 @@ Everything else in the script (API calls, polling, downloading) stays the same â
 ### 5. Run the script
 
 ```bash
-python your_script_name.py
+python paper.py
 ```
 
 The script will:
